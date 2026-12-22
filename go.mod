@@ -2,7 +2,7 @@ module github.com/madflow/markymark
 
 go 1.26.0
 
-require github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332
+require github.com/gomarkdown/markdown v0.0.0-20261222184205-63c6cba2a643
 
 require (
 	github.com/a-h/templ v0.3.1070
