@@ -50,6 +50,8 @@ github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332 h1:2bMNZuwlvpx
 github.com/gomarkdown/markdown v0.0.0-20261011113952-f83953680332/go.mod h1:zLCvXLlUnS5tvOi4hpJgzzpJsq0+dliwn85VbPh1JbQ=
 github.com/gomarkdown/markdown v0.0.0-20261222184205-63c6cba2a643 h1:iXwf461cfnuMiszjvIghgrMUYnKV16KP6tXiKTQEGHI=
 github.com/gomarkdown/markdown v0.0.0-20261222184205-63c6cba2a643/go.mod h1:y1k49yXXXS2Kifibe9TEOef1b8dMvgpCrSMq4iKd7D8=
+github.com/gomarkdown/markdown v0.0.0-20261224002353-297190593a16 h1:POcoVVoPsXwjzYoK9LZAzURC2NJrYF/pZzlQ9Xv0iJQ=
+github.com/gomarkdown/markdown v0.0.0-20261224002353-297190593a16/go.mod h1:y1k49yXXXS2Kifibe9TEOef1b8dMvgpCrSMq4iKd7D8=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c h1:+mdjkGKdHQG3305AYmdv1U2eRNDiU2ErMBj1gwrq8eQ=
